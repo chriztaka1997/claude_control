@@ -23,6 +23,13 @@ npm run build && npm start
 npm test
 ```
 
+## Package as a desktop app
+```sh
+npm run dist       # dist/Claude Control-<version>-arm64.dmg and .zip
+npm run dist:dir   # just dist/mac-arm64/Claude Control.app, faster
+```
+The build is unsigned, so the first time you open it, right-click the app and choose **Open**. node-pty is kept outside the asar archive so its native module and `spawn-helper` can load.
+
 ## Dots
 | Dot | Meaning |
 |---|---|
